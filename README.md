@@ -1,6 +1,12 @@
 # Suhas Patil — Developer Portfolio
 
+[![Live Site](https://img.shields.io/badge/Live-suhas--patil--portfolio.onrender.com-46E3B7?logo=render&logoColor=white)](https://suhas-patil-portfolio.onrender.com)
+
 Personal developer portfolio built with **React**, **Vite**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
+
+## 🌐 Live Portfolio
+
+**Live 24/7 at:** [https://suhas-patil-portfolio.onrender.com](https://suhas-patil-portfolio.onrender.com)
 
 ## Local Development
 
